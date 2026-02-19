@@ -1,0 +1,21 @@
+<<<<<<< HEAD
+fastapi==0.115.0
+uvicorn==0.30.6
+scikit-learn==1.6.1
+pandas==2.2.2
+numpy==1.26.4
+joblib==1.4.2
+
+
+
+
+
+
+
+=======
+streamlit
+requests
+uvicorn[standard]
+>>>>>>> 6dcc204 (add uvicorn)
+
+
